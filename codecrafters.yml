@@ -1,0 +1,4 @@
+language: python
+app_dir: app
+buildpack: python-3.13
+debug: true
